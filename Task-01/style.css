@@ -6,3 +6,9 @@ body{
 h1 {
     color: darkblue;
 }
+
+button {
+    background-color: gray;
+    color: white;
+    padding: 10px 20px;
+}
