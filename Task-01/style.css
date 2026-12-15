@@ -7,8 +7,14 @@ h1 {
     color: darkblue;
 }
 
-button {
+.booking-btn {
     background-color: blue;
     color: white;
+    padding: 10px 20px;
+}
+
+.login-btn {
+    background-color: red;
+    color: black;
     padding: 10px 20px;
 }
